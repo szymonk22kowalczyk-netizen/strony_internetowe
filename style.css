@@ -1,0 +1,53 @@
+/* === Reset i zmienne === */
+:root {
+  --color-primary: #007bff;
+  --color-accent: #17a2b8;
+  --color-highlight: #ffc107;
+  --color-bg: #1e1e2e;
+  --color-text: #e0e0e0;
+  --color-border: #444;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000000;
+  color: var(--color-text);
+}
+
+/* TODO: stylowanie karty gracza */
+.player-card {
+  background-color: #1e1e2e;
+  border: 5px solid #007bff;
+  border-radius: 10px;
+  width: 300px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.card-header {
+  text-align: center;
+  padding: 15px;
+  border: 5px solid var(--color-primary);
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+/*20, 10, 0 255, 110, 0*/
+.card-section {
+  text-align: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 5px solid #ffffff;
+}
+.bio {
+  border-left: 4px solid #ff0000;
+  border-radius: 10px;
+}
+.bronie {
+  border-left: 4px solid #000aff;
+  border-radius: 10px;
+}
